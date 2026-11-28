@@ -1,10 +1,10 @@
-![IcedCoffee Beta 1](beta-1-banner.png)
-
 # IcedCoffee
 
-IcedCoffee is a Mac app that keeps your resume, cover letters and job applications in one place.
+IcedCoffee is a free Mac app that keeps your resume, cover letters and job applications in one place, with your robot working right inside it.
 
-## [Download IcedCoffee for Mac](https://github.com/qmanning/icedcoffee-releases/releases/latest)
+**Now: Release Candidate 1 (0.5.0-rc.1).**
+
+## [Download IcedCoffee for Mac, free](https://github.com/qmanning/icedcoffee-releases/releases/latest)
 
 Pick the DMG for your Mac (Apple silicon or Intel), drag IcedCoffee into Applications, and open it.
 
